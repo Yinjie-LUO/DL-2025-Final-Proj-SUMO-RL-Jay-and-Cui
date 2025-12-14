@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2025-11-28 15:04:17 by Eclipse SUMO netedit Version 1.22.0
+<neteditConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/neteditConfiguration.xsd">
+
+    <input>
+        <sumocfg-file value="C:\Users\YinjieLuo\Desktop\DL-Final Project\sumo_scenario\intersection.sumocfg"/>
+        <additional-files value="C:\Users\YinjieLuo\Desktop\DL-Final Project\sumo_scenario\intersection.add.xml"/>
+        <route-files value="C:\Users\YinjieLuo\Desktop\DL-Final Project\sumo_scenario\intersection.rou.xml"/>
+        <sumo-net-file value="C:\MATLAB\R2024b\bin\DL-FinalProj-SumoRL\sumo_scenario\intersection.net.xml"/>
+    </input>
+
+    <output>
+        <output-file value="C:\MATLAB\R2024b\bin\DL-FinalProj-SumoRL\sumo_scenario\intersection.net.xml"/>
+    </output>
+
+    <processing>
+        <geometry.min-radius.fix.railways value="false"/>
+        <geometry.max-grade.fix value="false"/>
+        <offset.disable-normalization value="true"/>
+        <lefthand value="0"/>
+    </processing>
+
+    <junctions>
+        <no-turnarounds value="true"/>
+        <junctions.corner-detail value="5"/>
+        <junctions.limit-turn-speed value="5.50"/>
+        <rectangular-lane-cut value="0"/>
+    </junctions>
+
+    <pedestrian>
+        <walkingareas value="0"/>
+    </pedestrian>
+
+</neteditConfiguration>
+-->
+
+<net version="1.20" junctionCornerDetail="5" limitTurnSpeed="5.50" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/net_file.xsd">
+
+    <location netOffset="0.00,0.00" convBoundary="-400.00,-200.00,0.00,200.00" origBoundary="-10000000000.00,-10000000000.00,10000000000.00,10000000000.00" projParameter="!"/>
+
+    <edge id=":Node5_0" function="internal">
+        <lane id=":Node5_0_0" index="0" speed="6.51" length="9.03" shape="-208.00,13.60 -208.35,11.15 -209.40,9.40 -211.15,8.35 -213.60,8.00"/>
+    </edge>
+    <edge id=":Node5_1" function="internal">
+        <lane id=":Node5_1_0" index="0" speed="13.89" length="27.20" shape="-208.00,13.60 -208.00,-13.60"/>
+        <lane id=":Node5_1_1" index="1" speed="13.89" length="27.20" shape="-204.80,13.60 -204.80,-13.60"/>
+        <lane id=":Node5_1_2" index="2" speed="13.89" length="27.20" shape="-201.60,13.60 -201.60,-13.60"/>
+    </edge>
+    <edge id=":Node5_4" function="internal">
+        <lane id=":Node5_4_0" index="0" speed="10.36" length="5.01" shape="-201.60,13.60 -200.89,8.64"/>
+    </edge>
+    <edge id=":Node5_20" function="internal">
+        <lane id=":Node5_20_0" index="0" speed="10.36" length="19.50" shape="-200.89,8.64 -200.65,6.95 -197.80,2.20 -193.05,-0.65 -186.40,-1.60"/>
+    </edge>
+    <edge id=":Node5_5" function="internal">
+        <lane id=":Node5_5_0" index="0" speed="6.51" length="9.03" shape="-186.40,8.00 -188.85,8.35 -190.60,9.40 -191.65,11.15 -192.00,13.60"/>
+    </edge>
+    <edge id=":Node5_6" function="internal">
+        <lane id=":Node5_6_0" index="0" speed="13.89" length="27.20" shape="-186.40,8.00 -213.60,8.00"/>
+        <lane id=":Node5_6_1" index="1" speed="13.89" length="27.20" shape="-186.40,4.80 -213.60,4.80"/>
+        <lane id=":Node5_6_2" index="2" speed="13.89" length="27.20" shape="-186.40,1.60 -213.60,1.60"/>
+    </edge>
+    <edge id=":Node5_9" function="internal">
+        <lane id=":Node5_9_0" index="0" speed="10.36" length="5.01" shape="-186.40,1.60 -191.36,0.89"/>
+    </edge>
+    <edge id=":Node5_21" function="internal">
+        <lane id=":Node5_21_0" index="0" speed="10.36" length="19.50" shape="-191.36,0.89 -193.05,0.65 -197.80,-2.20 -200.65,-6.95 -201.60,-13.60"/>
+    </edge>
+    <edge id=":Node5_10" function="internal">
+        <lane id=":Node5_10_0" index="0" speed="6.51" length="9.03" shape="-192.00,-13.60 -191.65,-11.15 -190.60,-9.40 -188.85,-8.35 -186.40,-8.00"/>
+    </edge>
+    <edge id=":Node5_11" function="internal">
+        <lane id=":Node5_11_0" index="0" speed="13.89" length="27.20" shape="-192.00,-13.60 -192.00,13.60"/>
+        <lane id=":Node5_11_1" index="1" speed="13.89" length="27.20" shape="-195.20,-13.60 -195.20,13.60"/>
+        <lane id=":Node5_11_2" index="2" speed="13.89" length="27.20" shape="-198.40,-13.60 -198.40,13.60"/>
+    </edge>
+    <edge id=":Node5_14" function="internal">
+        <lane id=":Node5_14_0" index="0" speed="10.36" length="5.01" shape="-198.40,-13.60 -199.11,-8.64"/>
+    </edge>
+    <edge id=":Node5_22" function="internal">
+        <lane id=":Node5_22_0" index="0" speed="10.36" length="19.50" shape="-199.11,-8.64 -199.35,-6.95 -202.20,-2.20 -206.95,0.65 -213.60,1.60"/>
+    </edge>
+    <edge id=":Node5_15" function="internal">
+        <lane id=":Node5_15_0" index="0" speed="6.51" length="9.03" shape="-213.60,-8.00 -211.15,-8.35 -209.40,-9.40 -208.35,-11.15 -208.00,-13.60"/>
+    </edge>
+    <edge id=":Node5_16" function="internal">
+        <lane id=":Node5_16_0" index="0" speed="13.89" length="27.20" shape="-213.60,-8.00 -186.40,-8.00"/>
+        <lane id=":Node5_16_1" index="1" speed="13.89" length="27.20" shape="-213.60,-4.80 -186.40,-4.80"/>
+        <lane id=":Node5_16_2" index="2" speed="13.89" length="27.20" shape="-213.60,-1.60 -186.40,-1.60"/>
+    </edge>
+    <edge id=":Node5_19" function="internal">
+        <lane id=":Node5_19_0" index="0" speed="10.36" length="5.01" shape="-213.60,-1.60 -208.64,-0.89"/>
+    </edge>
+    <edge id=":Node5_23" function="internal">
+        <lane id=":Node5_23_0" index="0" speed="10.36" length="19.50" shape="-208.64,-0.89 -206.95,-0.65 -202.20,2.20 -199.35,6.95 -198.40,13.60"/>
+    </edge>
+
+    <edge id="E_1_5" from="Node1" to="Node5" priority="-1">
+        <lane id="E_1_5_0" index="0" speed="13.89" length="186.40" shape="-400.00,-8.00 -213.60,-8.00"/>
+        <lane id="E_1_5_1" index="1" speed="13.89" length="186.40" shape="-400.00,-4.80 -213.60,-4.80"/>
+        <lane id="E_1_5_2" index="2" speed="13.89" length="186.40" shape="-400.00,-1.60 -213.60,-1.60"/>
+    </edge>
+    <edge id="E_2_5" from="Node2" to="Node5" priority="-1">
+        <lane id="E_2_5_0" index="0" speed="13.89" length="186.40" shape="-208.00,200.00 -208.00,13.60"/>
+        <lane id="E_2_5_1" index="1" speed="13.89" length="186.40" shape="-204.80,200.00 -204.80,13.60"/>
+        <lane id="E_2_5_2" index="2" speed="13.89" length="186.40" shape="-201.60,200.00 -201.60,13.60"/>
+    </edge>
+    <edge id="E_3_5" from="Node3" to="Node5" priority="-1">
+        <lane id="E_3_5_0" index="0" speed="13.89" length="186.40" shape="0.00,8.00 -186.40,8.00"/>
+        <lane id="E_3_5_1" index="1" speed="13.89" length="186.40" shape="0.00,4.80 -186.40,4.80"/>
+        <lane id="E_3_5_2" index="2" speed="13.89" length="186.40" shape="0.00,1.60 -186.40,1.60"/>
+    </edge>
+    <edge id="E_4_5" from="Node4" to="Node5" priority="-1">
+        <lane id="E_4_5_0" index="0" speed="13.89" length="186.40" shape="-192.00,-200.00 -192.00,-13.60"/>
+        <lane id="E_4_5_1" index="1" speed="13.89" length="186.40" shape="-195.20,-200.00 -195.20,-13.60"/>
+        <lane id="E_4_5_2" index="2" speed="13.89" length="186.40" shape="-198.40,-200.00 -198.40,-13.60"/>
+    </edge>
+    <edge id="E_5_1" from="Node5" to="Node1" priority="-1">
+        <lane id="E_5_1_0" index="0" speed="13.89" length="186.40" shape="-213.60,8.00 -400.00,8.00"/>
+        <lane id="E_5_1_1" index="1" speed="13.89" length="186.40" shape="-213.60,4.80 -400.00,4.80"/>
+        <lane id="E_5_1_2" index="2" speed="13.89" length="186.40" shape="-213.60,1.60 -400.00,1.60"/>
+    </edge>
+    <edge id="E_5_2" from="Node5" to="Node2" priority="-1">
+        <lane id="E_5_2_0" index="0" speed="13.89" length="186.40" shape="-192.00,13.60 -192.00,200.00"/>
+        <lane id="E_5_2_1" index="1" speed="13.89" length="186.40" shape="-195.20,13.60 -195.20,200.00"/>
+        <lane id="E_5_2_2" index="2" speed="13.89" length="186.40" shape="-198.40,13.60 -198.40,200.00"/>
+    </edge>
+    <edge id="E_5_3" from="Node5" to="Node3" priority="-1">
+        <lane id="E_5_3_0" index="0" speed="13.89" length="186.40" shape="-186.40,-8.00 0.00,-8.00"/>
+        <lane id="E_5_3_1" index="1" speed="13.89" length="186.40" shape="-186.40,-4.80 0.00,-4.80"/>
+        <lane id="E_5_3_2" index="2" speed="13.89" length="186.40" shape="-186.40,-1.60 0.00,-1.60"/>
+    </edge>
+    <edge id="E_5_4" from="Node5" to="Node4" priority="-1">
+        <lane id="E_5_4_0" index="0" speed="13.89" length="186.40" shape="-208.00,-13.60 -208.00,-200.00"/>
+        <lane id="E_5_4_1" index="1" speed="13.89" length="186.40" shape="-204.80,-13.60 -204.80,-200.00"/>
+        <lane id="E_5_4_2" index="2" speed="13.89" length="186.40" shape="-201.60,-13.60 -201.60,-200.00"/>
+    </edge>
+
+    <tlLogic id="Node5" type="static" programID="0" offset="0">
+        <phase duration="42" state="GGGGgrrrrrGGGGgrrrrr"/>
+        <phase duration="3"  state="yyyyyrrrrryyyyyrrrrr"/>
+        <phase duration="42" state="rrrrrGGGGgrrrrrGGGGg"/>
+        <phase duration="3"  state="rrrrryyyyyrrrrryyyyy"/>
+    </tlLogic>
+
+    <junction id="Node1" type="dead_end" x="-400.00" y="0.00" incLanes="E_5_1_0 E_5_1_1 E_5_1_2" intLanes="" shape="-400.00,0.00 -400.00,9.60 -400.00,0.00"/>
+    <junction id="Node2" type="dead_end" x="-200.00" y="200.00" incLanes="E_5_2_0 E_5_2_1 E_5_2_2" intLanes="" shape="-200.00,200.00 -190.40,200.00 -200.00,200.00"/>
+    <junction id="Node3" type="dead_end" x="0.00" y="0.00" incLanes="E_5_3_0 E_5_3_1 E_5_3_2" intLanes="" shape="0.00,0.00 0.00,-9.60 0.00,0.00"/>
+    <junction id="Node4" type="dead_end" x="-200.00" y="-200.00" incLanes="E_5_4_0 E_5_4_1 E_5_4_2" intLanes="" shape="-200.00,-200.00 -209.60,-200.00 -200.00,-200.00"/>
+    <junction id="Node5" type="traffic_light" x="-200.00" y="0.00" incLanes="E_2_5_0 E_2_5_1 E_2_5_2 E_3_5_0 E_3_5_1 E_3_5_2 E_4_5_0 E_4_5_1 E_4_5_2 E_1_5_0 E_1_5_1 E_1_5_2" intLanes=":Node5_0_0 :Node5_1_0 :Node5_1_1 :Node5_1_2 :Node5_20_0 :Node5_5_0 :Node5_6_0 :Node5_6_1 :Node5_6_2 :Node5_21_0 :Node5_10_0 :Node5_11_0 :Node5_11_1 :Node5_11_2 :Node5_22_0 :Node5_15_0 :Node5_16_0 :Node5_16_1 :Node5_16_2 :Node5_23_0" shape="-209.60,13.60 -190.40,13.60 -189.96,11.38 -189.40,10.60 -188.62,10.04 -187.62,9.71 -186.40,9.60 -186.40,-9.60 -188.62,-10.04 -189.40,-10.60 -189.96,-11.38 -190.29,-12.38 -190.40,-13.60 -209.60,-13.60 -210.04,-11.38 -210.60,-10.60 -211.38,-10.04 -212.38,-9.71 -213.60,-9.60 -213.60,9.60 -211.38,10.04 -210.60,10.60 -210.04,11.38 -209.71,12.38">
+        <request index="0"  response="00000000000000000000" foes="00000000000111000000" cont="0"/>
+        <request index="1"  response="10000000001000000000" foes="11111100001111000000" cont="0"/>
+        <request index="2"  response="10000000001000000000" foes="11111100001111000000" cont="0"/>
+        <request index="3"  response="10000000001000000000" foes="11111100001111000000" cont="0"/>
+        <request index="4"  response="10000011101000000000" foes="11110011101111000000" cont="1"/>
+        <request index="5"  response="00000011100000000000" foes="00000011100000000000" cont="0"/>
+        <request index="6"  response="00000111100000011111" foes="10000111100000011111" cont="0"/>
+        <request index="7"  response="00000111100000011111" foes="10000111100000011111" cont="0"/>
+        <request index="8"  response="00000111100000011111" foes="10000111100000011111" cont="0"/>
+        <request index="9"  response="01110111100000011110" foes="01110111100000011110" cont="1"/>
+        <request index="10" response="00000000000000000000" foes="01110000000000000000" cont="0"/>
+        <request index="11" response="10000000001000000000" foes="11110000001111110000" cont="0"/>
+        <request index="12" response="10000000001000000000" foes="11110000001111110000" cont="0"/>
+        <request index="13" response="10000000001000000000" foes="11110000001111110000" cont="0"/>
+        <request index="14" response="10000000001000001110" foes="11110000001111001110" cont="1"/>
+        <request index="15" response="00000000000000001110" foes="00000000000000001110" cont="0"/>
+        <request index="16" response="00000111110000011110" foes="00000111111000011110" cont="0"/>
+        <request index="17" response="00000111110000011110" foes="00000111111000011110" cont="0"/>
+        <request index="18" response="00000111110000011110" foes="00000111111000011110" cont="0"/>
+        <request index="19" response="00000111100111011110" foes="00000111100111011110" cont="1"/>
+    </junction>
+
+    <junction id=":Node5_20_0" type="internal" x="-200.89" y="8.64" incLanes=":Node5_4_0 E_4_5_0 E_4_5_1 E_4_5_2" intLanes=":Node5_6_0 :Node5_6_1 :Node5_6_2 :Node5_9_0 :Node5_10_0 :Node5_11_0 :Node5_11_1 :Node5_11_2 :Node5_16_0 :Node5_16_1 :Node5_16_2 :Node5_19_0"/>
+    <junction id=":Node5_21_0" type="internal" x="-191.36" y="0.89" incLanes=":Node5_9_0 E_1_5_0 E_1_5_1 E_1_5_2" intLanes=":Node5_1_0 :Node5_1_1 :Node5_1_2 :Node5_4_0 :Node5_11_0 :Node5_11_1 :Node5_11_2 :Node5_14_0 :Node5_15_0 :Node5_16_0 :Node5_16_1 :Node5_16_2"/>
+    <junction id=":Node5_22_0" type="internal" x="-199.11" y="-8.64" incLanes=":Node5_14_0 E_2_5_0 E_2_5_1 E_2_5_2" intLanes=":Node5_0_0 :Node5_1_0 :Node5_1_1 :Node5_1_2 :Node5_6_0 :Node5_6_1 :Node5_6_2 :Node5_9_0 :Node5_16_0 :Node5_16_1 :Node5_16_2 :Node5_19_0"/>
+    <junction id=":Node5_23_0" type="internal" x="-208.64" y="-0.89" incLanes=":Node5_19_0 E_3_5_0 E_3_5_1 E_3_5_2" intLanes=":Node5_1_0 :Node5_1_1 :Node5_1_2 :Node5_4_0 :Node5_5_0 :Node5_6_0 :Node5_6_1 :Node5_6_2 :Node5_11_0 :Node5_11_1 :Node5_11_2 :Node5_14_0"/>
+
+    <connection from="E_1_5" to="E_5_4" fromLane="0" toLane="0" via=":Node5_15_0" tl="Node5" linkIndex="15" dir="r" state="o"/>
+    <connection from="E_1_5" to="E_5_3" fromLane="0" toLane="0" via=":Node5_16_0" tl="Node5" linkIndex="16" dir="s" state="o"/>
+    <connection from="E_1_5" to="E_5_3" fromLane="1" toLane="1" via=":Node5_16_1" tl="Node5" linkIndex="17" dir="s" state="o"/>
+    <connection from="E_1_5" to="E_5_3" fromLane="2" toLane="2" via=":Node5_16_2" tl="Node5" linkIndex="18" dir="s" state="o"/>
+    <connection from="E_1_5" to="E_5_2" fromLane="2" toLane="2" via=":Node5_19_0" tl="Node5" linkIndex="19" dir="l" state="o"/>
+    <connection from="E_2_5" to="E_5_1" fromLane="0" toLane="0" via=":Node5_0_0" tl="Node5" linkIndex="0" dir="r" state="O"/>
+    <connection from="E_2_5" to="E_5_4" fromLane="0" toLane="0" via=":Node5_1_0" tl="Node5" linkIndex="1" dir="s" state="O"/>
+    <connection from="E_2_5" to="E_5_4" fromLane="1" toLane="1" via=":Node5_1_1" tl="Node5" linkIndex="2" dir="s" state="O"/>
+    <connection from="E_2_5" to="E_5_4" fromLane="2" toLane="2" via=":Node5_1_2" tl="Node5" linkIndex="3" dir="s" state="O"/>
+    <connection from="E_2_5" to="E_5_3" fromLane="2" toLane="2" via=":Node5_4_0" tl="Node5" linkIndex="4" dir="l" state="o"/>
+    <connection from="E_3_5" to="E_5_2" fromLane="0" toLane="0" via=":Node5_5_0" tl="Node5" linkIndex="5" dir="r" state="o"/>
+    <connection from="E_3_5" to="E_5_1" fromLane="0" toLane="0" via=":Node5_6_0" tl="Node5" linkIndex="6" dir="s" state="o"/>
+    <connection from="E_3_5" to="E_5_1" fromLane="1" toLane="1" via=":Node5_6_1" tl="Node5" linkIndex="7" dir="s" state="o"/>
+    <connection from="E_3_5" to="E_5_1" fromLane="2" toLane="2" via=":Node5_6_2" tl="Node5" linkIndex="8" dir="s" state="o"/>
+    <connection from="E_3_5" to="E_5_4" fromLane="2" toLane="2" via=":Node5_9_0" tl="Node5" linkIndex="9" dir="l" state="o"/>
+    <connection from="E_4_5" to="E_5_3" fromLane="0" toLane="0" via=":Node5_10_0" tl="Node5" linkIndex="10" dir="r" state="O"/>
+    <connection from="E_4_5" to="E_5_2" fromLane="0" toLane="0" via=":Node5_11_0" tl="Node5" linkIndex="11" dir="s" state="O"/>
+    <connection from="E_4_5" to="E_5_2" fromLane="1" toLane="1" via=":Node5_11_1" tl="Node5" linkIndex="12" dir="s" state="O"/>
+    <connection from="E_4_5" to="E_5_2" fromLane="2" toLane="2" via=":Node5_11_2" tl="Node5" linkIndex="13" dir="s" state="O"/>
+    <connection from="E_4_5" to="E_5_1" fromLane="2" toLane="2" via=":Node5_14_0" tl="Node5" linkIndex="14" dir="l" state="o"/>
+
+    <connection from=":Node5_0" to="E_5_1" fromLane="0" toLane="0" dir="r" state="M"/>
+    <connection from=":Node5_1" to="E_5_4" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":Node5_1" to="E_5_4" fromLane="1" toLane="1" dir="s" state="M"/>
+    <connection from=":Node5_1" to="E_5_4" fromLane="2" toLane="2" dir="s" state="M"/>
+    <connection from=":Node5_4" to="E_5_3" fromLane="0" toLane="2" via=":Node5_20_0" dir="l" state="m"/>
+    <connection from=":Node5_20" to="E_5_3" fromLane="0" toLane="2" dir="l" state="M"/>
+    <connection from=":Node5_5" to="E_5_2" fromLane="0" toLane="0" dir="r" state="M"/>
+    <connection from=":Node5_6" to="E_5_1" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":Node5_6" to="E_5_1" fromLane="1" toLane="1" dir="s" state="M"/>
+    <connection from=":Node5_6" to="E_5_1" fromLane="2" toLane="2" dir="s" state="M"/>
+    <connection from=":Node5_9" to="E_5_4" fromLane="0" toLane="2" via=":Node5_21_0" dir="l" state="m"/>
+    <connection from=":Node5_21" to="E_5_4" fromLane="0" toLane="2" dir="l" state="M"/>
+    <connection from=":Node5_10" to="E_5_3" fromLane="0" toLane="0" dir="r" state="M"/>
+    <connection from=":Node5_11" to="E_5_2" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":Node5_11" to="E_5_2" fromLane="1" toLane="1" dir="s" state="M"/>
+    <connection from=":Node5_11" to="E_5_2" fromLane="2" toLane="2" dir="s" state="M"/>
+    <connection from=":Node5_14" to="E_5_1" fromLane="0" toLane="2" via=":Node5_22_0" dir="l" state="m"/>
+    <connection from=":Node5_22" to="E_5_1" fromLane="0" toLane="2" dir="l" state="M"/>
+    <connection from=":Node5_15" to="E_5_4" fromLane="0" toLane="0" dir="r" state="M"/>
+    <connection from=":Node5_16" to="E_5_3" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":Node5_16" to="E_5_3" fromLane="1" toLane="1" dir="s" state="M"/>
+    <connection from=":Node5_16" to="E_5_3" fromLane="2" toLane="2" dir="s" state="M"/>
+    <connection from=":Node5_19" to="E_5_2" fromLane="0" toLane="2" via=":Node5_23_0" dir="l" state="m"/>
+    <connection from=":Node5_23" to="E_5_2" fromLane="0" toLane="2" dir="l" state="M"/>
+
+</net>

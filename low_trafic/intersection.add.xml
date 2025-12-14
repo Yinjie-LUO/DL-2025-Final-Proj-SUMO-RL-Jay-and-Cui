@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2025-11-28 12:49:37 by Eclipse SUMO netedit Version 1.22.0
+-->
+
+<additional xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/additional_file.xsd">
+    <!-- Detectors -->
+    <laneAreaDetector id="EB_0" lane="E_1_5_0" pos="115.00" length="70.00" period="300.00" file="EB_0.xml" friendlyPos="1"/>
+    <laneAreaDetector id="EB_1" lane="E_1_5_1" pos="115.00" length="70.00" period="300.00" file="EB_0.xml" friendlyPos="1"/>
+    <laneAreaDetector id="EB_2" lane="E_1_5_2" pos="115.00" length="70.00" period="300.00" file="EB_2.xml" friendlyPos="1"/>
+    <laneAreaDetector id="NB_0" lane="E_4_5_0" pos="115.00" length="70.00" period="300.00" file="NB_0.xml" friendlyPos="1"/>
+    <laneAreaDetector id="NB_1" lane="E_4_5_1" pos="115.00" length="70.00" period="300.00" file="NB_1.xml" friendlyPos="1"/>
+    <laneAreaDetector id="NB_2" lane="E_4_5_2" pos="115.00" length="70.00" period="300.00" file="NB_2.xml" friendlyPos="1"/>
+    <laneAreaDetector id="SB_0" lane="E_2_5_0" pos="115.00" length="70.00" period="300.00" file="SB_0.xml" friendlyPos="1"/>
+    <laneAreaDetector id="SB_1" lane="E_2_5_1" pos="115.00" length="70.00" period="300.00" file="SB_1.xml" friendlyPos="1"/>
+    <laneAreaDetector id="SB_2" lane="E_2_5_2" pos="115.00" length="70.00" period="300.00" file="SB_2.xml" friendlyPos="1"/>
+    <laneAreaDetector id="WB_0" lane="E_3_5_0" pos="115.00" length="70.00" period="300.00" file="WB_0.xml" friendlyPos="1"/>
+    <laneAreaDetector id="WB_1" lane="E_3_5_1" pos="115.00" length="70.00" period="300.00" file="WB_1.xml" friendlyPos="1"/>
+    <laneAreaDetector id="WB_2" lane="E_3_5_2" pos="115.00" length="70.00" period="300.00" file="WB_2.xml" friendlyPos="1"/>
+</additional>
